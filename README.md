@@ -1,16 +1,7 @@
 # news_app
 
-A new Flutter project.
+News App we build News App in Flutter in this application we add some public news Api 
+to get the data and show the data in the screen we also add some button user can check news regarding hes interest 
+we add categories wise news like health , entertainment , sports , teachnology , and many more 
+that's all about the News App 
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
